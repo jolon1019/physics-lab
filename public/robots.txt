@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /record
+
+Sitemap: https://www.zzzx.xyz/sitemap.xml
